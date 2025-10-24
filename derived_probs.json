@@ -1,0 +1,352 @@
+[
+    {
+        "prompt": "The book on the table",
+        "logits_for_is": 5.03125,
+        "logits_for_was": 3.59375,
+        "prob_is": 7.033348083496094e-06,
+        "prob_was": 1.6689300537109375e-06
+    },
+    {
+        "prompt": "The primary reason for the delay",
+        "logits_for_is": 6.375,
+        "logits_for_was": 7.46875,
+        "prob_is": 6.817281246185303e-07,
+        "prob_was": 2.041459083557129e-06
+    },
+    {
+        "prompt": "The man in the gray suit",
+        "logits_for_is": 3.3125,
+        "logits_for_was": 3.75,
+        "prob_is": 2.5331974029541016e-06,
+        "prob_was": 3.904104232788086e-06
+    },
+    {
+        "prompt": "The decision to leave",
+        "logits_for_is": -0.1328125,
+        "logits_for_was": 0.62890625,
+        "prob_is": 3.334134817123413e-07,
+        "prob_was": 7.152557373046875e-07
+    },
+    {
+        "prompt": "What he told me",
+        "logits_for_is": 4.3125,
+        "logits_for_was": 4.53125,
+        "prob_is": 2.250075340270996e-06,
+        "prob_was": 2.8014183044433594e-06
+    },
+    {
+        "prompt": "The data in the report",
+        "logits_for_is": 5.4375,
+        "logits_for_was": 4.09375,
+        "prob_is": 7.3909759521484375e-06,
+        "prob_was": 1.9371509552001953e-06
+    },
+    {
+        "prompt": "The cat sleeping on the chair",
+        "logits_for_is": 4.1875,
+        "logits_for_was": 2.953125,
+        "prob_is": 4.4405460357666016e-06,
+        "prob_was": 1.296401023864746e-06
+    },
+    {
+        "prompt": "The source of the problem",
+        "logits_for_is": 6.84375,
+        "logits_for_was": 4.09375,
+        "prob_is": 1.4543533325195312e-05,
+        "prob_was": 9.275972843170166e-07
+    },
+    {
+        "prompt": "The strategy we discussed",
+        "logits_for_is": 4.8125,
+        "logits_for_was": 4.8125,
+        "prob_is": 1.385807991027832e-06,
+        "prob_was": 1.385807991027832e-06
+    },
+    {
+        "prompt": "The person in charge",
+        "logits_for_is": 3.984375,
+        "logits_for_was": 2.21875,
+        "prob_is": 1.080334186553955e-06,
+        "prob_was": 1.8440186977386475e-07
+    },
+    {
+        "prompt": "The car parked across the street",
+        "logits_for_is": 4.625,
+        "logits_for_was": 4.28125,
+        "prob_is": 2.5331974029541016e-06,
+        "prob_was": 1.7955899238586426e-06
+    },
+    {
+        "prompt": "The restaurant on Main Street",
+        "logits_for_is": 4.71875,
+        "logits_for_was": 3.96875,
+        "prob_is": 4.023313522338867e-06,
+        "prob_was": 1.8998980522155762e-06
+    },
+    {
+        "prompt": "The best part of the trip",
+        "logits_for_is": 6.375,
+        "logits_for_was": 8.1875,
+        "prob_is": 2.1457672119140625e-06,
+        "prob_was": 1.3113021850585938e-05
+    },
+    {
+        "prompt": "The real issue here",
+        "logits_for_is": 9.25,
+        "logits_for_was": 4.46875,
+        "prob_is": 9.47713851928711e-06,
+        "prob_was": 7.916241884231567e-08
+    },
+    {
+        "prompt": "The final answer to the question",
+        "logits_for_is": 6.46875,
+        "logits_for_was": 3.921875,
+        "prob_is": 6.854534149169922e-06,
+        "prob_was": 5.364418029785156e-07
+    },
+    {
+        "prompt": "The house on the corner",
+        "logits_for_is": 5.78125,
+        "logits_for_was": 5.0625,
+        "prob_is": 3.248453140258789e-06,
+        "prob_was": 1.5869736671447754e-06
+    },
+    {
+        "prompt": "The subject of the email",
+        "logits_for_is": 5.5,
+        "logits_for_was": 4.75,
+        "prob_is": 1.049041748046875e-05,
+        "prob_was": 4.947185516357422e-06
+    },
+    {
+        "prompt": "The computer showing the error",
+        "logits_for_is": 4.59375,
+        "logits_for_was": 2.171875,
+        "prob_is": 2.4884939193725586e-06,
+        "prob_was": 2.207234501838684e-07
+    },
+    {
+        "prompt": "The only thing that mattered",
+        "logits_for_is": 7.5,
+        "logits_for_was": 11.375,
+        "prob_is": 1.7508864402770996e-06,
+        "prob_was": 8.440017700195312e-05
+    },
+    {
+        "prompt": "The plan for the event",
+        "logits_for_is": 5.53125,
+        "logits_for_was": 4.28125,
+        "prob_is": 1.0609626770019531e-05,
+        "prob_was": 3.039836883544922e-06
+    },
+    {
+        "prompt": "The movie we watched",
+        "logits_for_is": 5.15625,
+        "logits_for_was": 7.5625,
+        "prob_is": 4.6938657760620117e-07,
+        "prob_was": 5.185604095458984e-06
+    },
+    {
+        "prompt": "The most important detail",
+        "logits_for_is": 6.84375,
+        "logits_for_was": 4.1875,
+        "prob_is": 7.808208465576172e-06,
+        "prob_was": 5.513429641723633e-07
+    },
+    {
+        "prompt": "The key to success",
+        "logits_for_is": 7.0625,
+        "logits_for_was": 2.6875,
+        "prob_is": 1.6540288925170898e-06,
+        "prob_was": 2.0838342607021332e-08
+    },
+    {
+        "prompt": "The message from the manager",
+        "logits_for_is": 4.8125,
+        "logits_for_was": 2.453125,
+        "prob_is": 1.239776611328125e-05,
+        "prob_was": 1.1771917343139648e-06
+    },
+    {
+        "prompt": "The code in the repository",
+        "logits_for_is": 4.15625,
+        "logits_for_was": 0.2353515625,
+        "prob_is": 9.894371032714844e-06,
+        "prob_was": 1.955777406692505e-07
+    },
+    {
+        "prompt": "The new policy",
+        "logits_for_is": 4.5,
+        "logits_for_was": 3.0,
+        "prob_is": 3.1441450119018555e-06,
+        "prob_was": 7.003545761108398e-07
+    },
+    {
+        "prompt": "The old building",
+        "logits_for_is": 3.546875,
+        "logits_for_was": 3.765625,
+        "prob_is": 1.4081597328186035e-06,
+        "prob_was": 1.7508864402770996e-06
+    },
+    {
+        "prompt": "The first item on the list",
+        "logits_for_is": 7.875,
+        "logits_for_was": 5.59375,
+        "prob_is": 1.52587890625e-05,
+        "prob_was": 1.55717134475708e-06
+    },
+    {
+        "prompt": "The most likely outcome",
+        "logits_for_is": 7.84375,
+        "logits_for_was": 5.0,
+        "prob_is": 3.471970558166504e-06,
+        "prob_was": 2.0209699869155884e-07
+    },
+    {
+        "prompt": "The dog in the yard",
+        "logits_for_is": 4.5,
+        "logits_for_was": 1.796875,
+        "prob_is": 1.1026859283447266e-05,
+        "prob_was": 7.37607479095459e-07
+    },
+    {
+        "prompt": "The painting on the wall",
+        "logits_for_is": 5.75,
+        "logits_for_was": 4.0625,
+        "prob_is": 1.245737075805664e-05,
+        "prob_was": 2.3096799850463867e-06
+    },
+    {
+        "prompt": "The person who called",
+        "logits_for_is": -0.458984375,
+        "logits_for_was": 0.71484375,
+        "prob_is": 1.471489667892456e-07,
+        "prob_was": 4.7497451305389404e-07
+    },
+    {
+        "prompt": "The next item on the agenda",
+        "logits_for_is": 7.4375,
+        "logits_for_was": 6.84375,
+        "prob_is": 4.380941390991211e-06,
+        "prob_was": 2.428889274597168e-06
+    },
+    {
+        "prompt": "The file on the server",
+        "logits_for_is": 5.8125,
+        "logits_for_was": 2.59375,
+        "prob_is": 3.361701965332031e-05,
+        "prob_was": 1.341104507446289e-06
+    },
+    {
+        "prompt": "The teacher's main point",
+        "logits_for_is": 8.0625,
+        "logits_for_was": 7.03125,
+        "prob_is": 2.47955322265625e-05,
+        "prob_was": 8.881092071533203e-06
+    },
+    {
+        "prompt": "The music playing",
+        "logits_for_is": 2.71875,
+        "logits_for_was": 3.796875,
+        "prob_is": 2.7008354663848877e-07,
+        "prob_was": 7.934868335723877e-07
+    },
+    {
+        "prompt": "The guest speaker",
+        "logits_for_is": 4.25,
+        "logits_for_was": 5.125,
+        "prob_is": 4.023313522338867e-07,
+        "prob_was": 9.685754776000977e-07
+    },
+    {
+        "prompt": "The package on the doorstep",
+        "logits_for_is": 3.609375,
+        "logits_for_was": 4.21875,
+        "prob_is": 1.4975666999816895e-06,
+        "prob_was": 2.7567148208618164e-06
+    },
+    {
+        "prompt": "The weather forecast",
+        "logits_for_is": 6.71875,
+        "logits_for_was": 4.34375,
+        "prob_is": 3.769993782043457e-06,
+        "prob_was": 3.501772880554199e-07
+    },
+    {
+        "prompt": "The one thing he forgot",
+        "logits_for_is": 6.5625,
+        "logits_for_was": 9.125,
+        "prob_is": 3.3527612686157227e-06,
+        "prob_was": 4.3392181396484375e-05
+    },
+    {
+        "prompt": "The meeting's purpose",
+        "logits_for_is": 9.0,
+        "logits_for_was": 9.0,
+        "prob_is": 2.0384788513183594e-05,
+        "prob_was": 2.0384788513183594e-05
+    },
+    {
+        "prompt": "The project he manages",
+        "logits_for_is": 6.6875,
+        "logits_for_was": 2.078125,
+        "prob_is": 1.6808509826660156e-05,
+        "prob_was": 1.6763806343078613e-07
+    },
+    {
+        "prompt": "The phone ringing",
+        "logits_for_is": 3.796875,
+        "logits_for_was": 3.15625,
+        "prob_is": 1.3485550880432129e-06,
+        "prob_was": 7.078051567077637e-07
+    },
+    {
+        "prompt": "The correct approach",
+        "logits_for_is": 6.15625,
+        "logits_for_was": 3.59375,
+        "prob_is": 9.760260581970215e-07,
+        "prob_was": 7.543712854385376e-08
+    },
+    {
+        "prompt": "The signal from the tower",
+        "logits_for_is": 4.375,
+        "logits_for_was": 3.140625,
+        "prob_is": 1.2278556823730469e-05,
+        "prob_was": 3.5762786865234375e-06
+    },
+    {
+        "prompt": "The leader of the group",
+        "logits_for_is": 1.984375,
+        "logits_for_was": 0.4375,
+        "prob_is": 1.055002212524414e-05,
+        "prob_was": 2.2351741790771484e-06
+    },
+    {
+        "prompt": "The last cookie in the jar",
+        "logits_for_is": 4.75,
+        "logits_for_was": 5.0625,
+        "prob_is": 2.6673078536987305e-06,
+        "prob_was": 3.635883331298828e-06
+    },
+    {
+        "prompt": "The most difficult part",
+        "logits_for_is": 9.625,
+        "logits_for_was": 7.65625,
+        "prob_is": 3.725290298461914e-06,
+        "prob_was": 5.178153514862061e-07
+    },
+    {
+        "prompt": "The shadow in the corner",
+        "logits_for_is": 5.5625,
+        "logits_for_was": 3.96875,
+        "prob_is": 4.380941390991211e-06,
+        "prob_was": 8.866190910339355e-07
+    },
+    {
+        "prompt": "The story he wrote",
+        "logits_for_is": 3.796875,
+        "logits_for_was": 4.46875,
+        "prob_is": 1.780688762664795e-06,
+        "prob_was": 3.4868717193603516e-06
+    }
+]
